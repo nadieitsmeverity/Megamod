@@ -52,8 +52,13 @@ namespace mm {
         return r;
     }
 
+    // The save folder as a normal std::filesystem path (in Geode 6, toStdPath() gives a Result that can fail).
+    inline std::filesystem::path saveDir() {
+        return geode::Mod::get()->getSaveDir().toStdPath().unwrapOr(std::filesystem::path());
+    }
+
     inline std::filesystem::path configPath() {
-        return geode::Mod::get()->getSaveDir().toStdPath() / "megamobile-config.txt";
+        return saveDir() / "megamobile-config.txt";
     }
 
     inline void loadValues() {
@@ -68,7 +73,7 @@ namespace mm {
 
     inline void saveValues() {
         std::error_code ec;
-        std::filesystem::create_directories(geode::Mod::get()->getSaveDir().toStdPath(), ec);
+        std::filesystem::create_directories(saveDir(), ec);
         std::ofstream out(configPath(), std::ios::trunc);
         if (out) out << serialize(rt().values) << serializeKeys(rt().keys);
     }

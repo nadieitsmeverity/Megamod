@@ -116,7 +116,7 @@ namespace {
 // ------------------------------------------------------------ PlayLayer
 
 class $modify(MMPlayLayer, PlayLayer) {
-    bool init(GJGameLevel* level, bool useReplay, bool dontCreateObjects) {
+    bool init(GJGameLevel* level, bool dontCreateObjects) {   // GD 2.2091: no "useReplay" anymore
         mm::Runtime& r = mm::rt();
         r.stats.reset();
         r.attempt.reset();
@@ -129,7 +129,7 @@ class $modify(MMPlayLayer, PlayLayer) {
         r.startIndex = -1;
         r.pendingStart = mm::kNoPendingStart;
         mm::setBallVisible(false);
-        return PlayLayer::init(level, useReplay, dontCreateObjects);
+        return PlayLayer::init(level, dontCreateObjects);
     }
 
     void onQuit() {
