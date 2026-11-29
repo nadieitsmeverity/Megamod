@@ -111,8 +111,9 @@ namespace mm {
         const bool practice = pl->m_isPracticeMode;
         if (practice) pl->togglePracticeMode(false);
         pl->m_isTestMode = (obj != nullptr);   // test mode never saves progress
-        pl->m_currentCheckpoint = nullptr;
-        pl->setStartPosObject(obj);
+        // (GD 2.2091 has no m_currentCheckpoint and no setStartPosObject. Leaving practice mode above already
+        // clears the checkpoints, and the level reads the chosen StartPos from m_startPosObject when it resets.)
+        pl->m_startPosObject = obj;
         pl->resetLevel();
         pl->resetCamera();
         pl->startMusic();
