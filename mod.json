@@ -1,0 +1,114 @@
+{
+	"geode": "6.0.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091"
+	},
+	"version": "v2.0.0",
+	"id": "ejb3.megamobile",
+	"name": "MegaMod",
+	"developer": "EJB3",
+	"description": "By EJB3. Touch-friendly mod menu for Android and Windows in English, Spanish and Russian with a fun animated look: show clicks, start position switcher, key binds, noclip, jump hack, slow motion, visual and performance cuts, HUD, stats and presets.",
+	"resources": {
+		"files": [
+			"resources/DejaVuSans-Bold.ttf"
+		],
+		"sprites": [
+			"resources/ball.png",
+			"resources/click.png",
+			"resources/bg.png",
+			"resources/bg_mh.png",
+			"resources/star.png",
+			"resources/wall_mask.png",
+			"resources/wall_space.png",
+			"resources/wall_rocks.png",
+			"resources/wall_robtop.png",
+			"resources/soc_yt.png",
+			"resources/soc_x.png",
+			"resources/soc_tv.png",
+			"resources/soc_dc.png",
+			"resources/soc_ig.png",
+			"resources/soc_tt.png",
+			"resources/soc_fb.png",
+			"resources/soc_rd.png",
+			"resources/soc_tg.png",
+			"resources/soc_kk.png",
+			"resources/soc_st.png",
+			"resources/soc_gh.png",
+			"resources/soc_sp.png",
+			"resources/soc_sc.png",
+			"resources/soc_sn.png",
+			"resources/soc_bs.png",
+			"resources/soc_th.png",
+			"resources/soc_pn.png"
+		],
+		"fonts": {
+			"MegaFont": {
+				"path": "resources/DejaVuSans-Bold.ttf",
+				"size": 64,
+				"charset": "32-126,160-383,1024-1119"
+			}
+		}
+	},
+	"settings": {
+		"hide-button": {
+			"type": "bool",
+			"name": "Hide the round button / Ocultar el botón redondo",
+			"default": false,
+			"description": "Hides the round MM button completely. To open the menu, tap 5 times quickly in the top-left corner of the screen (outside of levels; it also works in the pause menu). Turn this off to get the button back.\n\nOculta por completo el botón redondo. Para abrir el menú toca 5 veces rápido la esquina superior izquierda de la pantalla (fuera de los niveles; también funciona en el menú de pausa). Desactívalo para recuperar el botón.\n\nПолностью скрывает круглую кнопку. Чтобы открыть меню, быстро коснитесь 5 раз левого верхнего угла экрана (вне уровней; в меню паузы тоже работает). Выключите, чтобы вернуть кнопку."
+		},
+		"megahack-style": {
+			"type": "bool",
+			"name": "MegaHack interface / Interfaz de MegaHack",
+			"default": false,
+			"description": "The button, the key and the corner taps open the MegaHack-style windows: dark windows side by side, one per group of options. Tap an option to switch it on or off; on number options tap the left or right side of the row to lower or raise it. The 'Mega Hack' window has the classic menu and its other tabs (Stats, Keys, StartPos, Backgrounds, Social). Tap empty space to close.\n\nEl botón, la tecla y los toques de la esquina abren las ventanas estilo MegaHack: ventanas oscuras una al lado de otra, una por grupo de opciones. Toca una opción para activarla o desactivarla; en las opciones con número toca el lado izquierdo o derecho de la fila para bajar o subir. La ventana 'Mega Hack' tiene el menú clásico y sus otras pestañas (Stats, Keys, StartPos, Backgrounds, Social). Toca un espacio vacío para cerrar.\n\nКнопка, клавиша и касания угла открывают окна в стиле MegaHack: тёмные окна рядом, по одному на группу опций. Нажмите на опцию, чтобы включить или выключить; у числовых опций нажмите левую или правую часть строки, чтобы уменьшить или увеличить. В окне 'Mega Hack' есть классическое меню и его вкладки. Нажмите на пустое место, чтобы закрыть."
+		},
+		"open-key": {
+			"type": "string",
+			"name": "Key to open the menu / Tecla para abrir el menú",
+			"default": "None",
+			"one-of": [
+				"None",
+				"A",
+				"B",
+				"C",
+				"D",
+				"E",
+				"F",
+				"G",
+				"H",
+				"I",
+				"J",
+				"K",
+				"L",
+				"M",
+				"N",
+				"O",
+				"P",
+				"Q",
+				"R",
+				"S",
+				"T",
+				"U",
+				"V",
+				"W",
+				"X",
+				"Y",
+				"Z",
+				"F1",
+				"F2",
+				"F3",
+				"F4",
+				"F5",
+				"F6",
+				"F7",
+				"F8",
+				"F9",
+				"F10",
+				"F11",
+				"F12"
+			],
+			"description": "Opens the menu with a key of a keyboard, also when the round button is hidden. It only opens the menu (it does not close it). Pick a key you do not use to type. You can also bind any key in the Keys tab.\n\nAbre el menú con una tecla del teclado, también cuando el botón redondo está oculto. Solo abre el menú (no lo cierra). Elige una tecla que no uses para escribir. También puedes asignar cualquier tecla en la pestaña Keys.\n\nОткрывает меню клавишей клавиатуры, в том числе когда круглая кнопка скрыта. Только открывает (не закрывает). Выберите клавишу, которой вы не печатаете. Любую клавишу можно также назначить во вкладке Keys."
+		}
+	}
+}
